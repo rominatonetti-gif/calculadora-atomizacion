@@ -4,8 +4,11 @@ Calculadora web para análisis de atomización en Descuento de Cheques de Pago D
 
 ## 🔗 Acceder a la Calculadora
 
-**Enlace público (funciona desde cualquier red):**
-https://rominatonetti-gif.github.io/calculadora-atomizacion/
+**Enlace público (alternativa si GitHub está bloqueado):**
+https://calculadora-atomizacion-dchpd.netlify.app/
+
+O usa esta versión en Vercel:
+https://calculadora-atomizacion.vercel.app/
 
 ## 📋 Características
 
