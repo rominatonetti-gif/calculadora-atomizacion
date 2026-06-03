@@ -25,9 +25,6 @@
     --success: #1E6B3A;
     --success-light: #E8F5EC;
     --success-text: #0F4022;
-    --warning: #8B5E0A;
-    --warning-light: #FDF3E1;
-    --warning-text: #6B4506;
     --radius: 10px;
     --radius-sm: 6px;
     --shadow: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
@@ -53,10 +50,9 @@
   .card-title::after { content: ''; flex: 1; height: 1px; background: var(--border); }
 
   .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; }
 
   @media (max-width: 580px) {
-    .grid2, .grid3 { grid-template-columns: 1fr; }
+    .grid2 { grid-template-columns: 1fr; }
   }
 
   .field { display: flex; flex-direction: column; gap: 5px; }
@@ -269,7 +265,7 @@
   }
 
   function fmt(n) {
-    return '$\u00a0' + Math.round(n).toLocaleString('es-AR');
+    return '$ ' + Math.round(n).toLocaleString('es-AR');
   }
 
   function calcular() {
